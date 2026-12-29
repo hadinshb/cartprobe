@@ -16,7 +16,9 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Testing",
 ]
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.urls]
 Homepage = "https://github.com/hadinshb/cartprobe"

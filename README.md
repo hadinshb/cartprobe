@@ -49,8 +49,8 @@ uv run pytest
 
 ## Roadmap
 
-- [x] **Day 0:** Pro repo scaffold, CI (`ruff` + `pyright` + `pytest`), ADR & contribution templates
-- [ ] **Phase I:** Scenario-planner agent loop, demo buggy store, workflow ADR, payment state machine, webhook chaos engine, `BugBench` v1
+- [x] **v0.1.0:** Repository scaffold, CI (`ruff` + `pyright` + `pytest`), ADR & contribution templates
+- [ ] **Phase I:** Scenario planner, demo buggy store, payment state machine, webhook chaos engine, `BugBench` v1
 - [ ] **Phase II:** CLI + Replay mode, Stripe Test Mode adapter, context engineering, PostgreSQL regression history, Playwright replay, AI Shopper Security Suite
 - [ ] **Phase III:** OpenTelemetry tracing, GitHub Actions reusable action, Ollama vs. cloud benchmarks, MCP server, `v1.0.0` release
 
